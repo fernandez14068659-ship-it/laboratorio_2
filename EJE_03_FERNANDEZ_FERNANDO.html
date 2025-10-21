@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es">
+<!-- Etiqueta raíz del documento con idioma español -->
+<head>
+    <!-- Cabecera del documento con metadatos y enlaces -->
+    <title>Plantilla Web - Laboratorio 2</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres como UTF-8 -->
+    <link rel="stylesheet" href="estilo_plantilla.css" type="text/css">
+    <!-- Enlace a la hoja de estilos CSS externa -->
+</head>
+<body>
+    <!-- Cuerpo del documento - contenido visible -->
+
+    <!-- Banner principal con colores del documento -->
+    <div id="banner">
+        <!-- Contenedor del banner con fondo de color -->
+        <h1>UNIVERSIDAD PÚBLICA DE EL ALTO</h1>
+        <!-- Título principal del banner -->
+        <h2>INGENIERÍA DE SISTEMAS</h2>
+        <!-- Subtítulo del banner -->
+    </div>
+
+    <!-- Menú de navegación horizontal -->
+    <div id="menu">
+        <!-- Contenedor del menú de navegación -->
+        <ul>
+            <!-- Lista no ordenada para los elementos del menú -->
+            <li><a href="#" onclick="mostrarInicio()">Inicio</a></li>
+            <!-- Elemento de menú para la sección Inicio -->
+            <li><a href="#" onclick="mostrarMaterias()">Materias</a></li>
+            <!-- Elemento de menú para la sección Materias -->
+            <li><a href="#" onclick="mostrarDocentes()">Docentes</a></li>
+            <!-- Elemento de menú para la sección Docentes -->
+            <li><a href="#" onclick="mostrarLaboratorio()">Laboratorio</a></li>
+            <!-- Elemento de menú para la sección Laboratorio -->
+        </ul>
+    </div>
+
+    <!-- Contenedor principal del contenido -->
+    <div id="contenido">
+        <!-- Área donde se muestra el contenido dinámico -->
+        <h2>Tecnologías Emergentes I</h2>
+        <!-- Título de la sección actual -->
+        <p>Bienvenido al Laboratorio 2 de Tecnologías Emergentes I</p>
+        <!-- Mensaje de bienvenida -->
+        <p>En este laboratorio aprendemos a crear páginas web con HTML, CSS y JavaScript.</p>
+        <!-- Descripción del contenido -->
+    </div>
+
+    <!-- Pie de página -->
+    <div id="pie">
+        <!-- Contenedor del pie de página -->
+        <p>Asignatura: Tecnologías Emergentes I - Docentes: Ph.D. Rogelio Mamani Ramos - M.Sc. Javier Hilari Condori</p>
+        <!-- Información de la asignatura y docentes -->
+    </div>
+
+    <!-- Script JavaScript para la funcionalidad interactiva -->
+    <script>
+        // Función para mostrar la sección de Inicio
+        function mostrarInicio() {
+            document.getElementById('contenido').innerHTML = `
+                <h2>Página de Inicio</h2>
+                <p><strong>Tecnologías Emergentes I</strong> es una materia fundamental en la carrera de Ingeniería de Sistemas.</p>
+                <p>En esta asignatura aprendemos sobre el desarrollo web moderno y las últimas tecnologías.</p>
+                <div class="tarjeta">
+                    <h3>Objetivos del Curso</h3>
+                    <ul>
+                        <li>Aprender HTML5 y CSS3</li>
+                        <li>Desarrollar interfaces web responsivas</li>
+                        <li>Implementar funcionalidad con JavaScript</li>
+                        <li>Crear proyectos web completos</li>
+                    </ul>
+                </div>
+            `;
+        }
+
+        // Función para mostrar la sección de Materias
+        function mostrarMaterias() {
+            document.getElementById('contenido').innerHTML = `
+                <h2>Materias del Semestre</h2>
+                <table>
+                    <tr>
+                        <th>Materia</th>
+                        <th>Código</th>
+                        <th>Horas</th>
+                        <th>Docente</th>
+                    </tr>
+                    <tr>
+                        <td>Tecnologías Emergentes I</td>
+                        <td>SIS-601</td>
+                        <td>4 horas</td>
+                        <td>Ph.D. Rogelio Mamani</td>
+                    </tr>
+                    <tr>
+                        <td>Base de Datos II</td>
+                        <td>SIS-602</td>
+                        <td>5 horas</td>
+                        <td>M.Sc. Carlos Pérez</td>
+                    </tr>
+                    <tr>
+                        <td>Redes de Computadoras</td>
+                        <td>SIS-603</td>
+                        <td>4 horas</td>
+                        <td>Ing. María López</td>
+                    </tr>
+                </table>
+            `;
+        }
+
+        // Función para mostrar la sección de Docentes
+        function mostrarDocentes() {
+            document.getElementById('contenido').innerHTML = `
+                <h2>Nuestros Docentes</h2>
+                <div class="docente">
+                    <h3>Ph.D. Rogelio Mamani Ramos</h3>
+                    <p><strong>Especialidad:</strong> Tecnologías Emergentes</p>
+                    <p><strong>Email:</strong> rogelio.mamani@upea.edu.bo</p>
+                </div>
+                <div class="docente">
+                    <h3>M.Sc. Javier Hilari Condori</h3>
+                    <p><strong>Especialidad:</strong> Desarrollo Web</p>
+                    <p><strong>Email:</strong> javier.hilari@upea.edu.bo</p>
+                </div>
+            `;
+        }
+
+        // Función para mostrar la sección de Laboratorio
+        function mostrarLaboratorio() {
+            document.getElementById('contenido').innerHTML = `
+                <h2>Laboratorio 2 - Ejercicios</h2>
+                <p>En este laboratorio hemos realizado los siguientes ejercicios:</p>
+                <ol>
+                    <li>Menú vertical con CSS</li>
+                    <li>Menú horizontal con CSS</li>
+                    <li>Plantilla web con hoja de estilos (esta página)</li>
+                </ol>
+                <div class="ejercicio">
+                    <h3>Objetivos Cumplidos</h3>
+                    <ul>
+                        <li>Aplicar estilos CSS a elementos HTML</li>
+                        <li>Crear menús de navegación</li>
+                        <li>Implementar interactividad con JavaScript</li>
+                        <li>Diseñar una plantilla web completa</li>
+                    </ul>
+                </div>
+            `;
+        }
+    </script>
+    <!-- Fin del código JavaScript -->
+
+</body>
+<!-- Fin del cuerpo del documento -->
+</html>
+<!-- Fin del documento HTML -->

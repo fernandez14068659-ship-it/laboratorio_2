@@ -1,0 +1,34 @@
+/* Estilos para el menú vertical de motores de búsqueda */
+
+/* Contenedor principal del menú */
+#menu {
+    font-family: Arial, sans-serif; /* Define la tipografía del menú */
+}
+
+/* Estilos para los párrafos dentro del menú */
+#menu p {
+    margin: 0px;  /* Elimina el margen exterior de los párrafos */
+    padding: 0px; /* Elimina el relleno interior de los párrafos */
+}
+
+/* Estilos para los enlaces del menú */
+#menu a {
+    display: block;        /* Convierte el enlace en elemento de bloque */
+    padding: 3px;         /* Añade relleno interno de 3px */
+    width: 160px;         /* Define un ancho fijo de 160px */
+    background-color: #f8f8f8; /* Color de fondo corregido (original tenía error) */
+    border-bottom: 1px solid #eeeeee; /* Línea divisoria inferior */
+    text-align: center;   /* Centra el texto horizontalmente */
+}
+
+/* Estilos para enlaces normales y visitados */
+#menu a:link, #menu a:visited {
+    color: #ff0000;       /* Color rojo para el texto */
+    text-decoration: none; /* Elimina el subrayado predeterminado */
+}
+
+/* Estilos para enlaces al pasar el mouse (hover) */
+#menu a:hover {
+    background-color: #336699; /* Cambia fondo a azul oscuro */
+    color: #ffffff;           /* Cambia texto a blanco */
+}

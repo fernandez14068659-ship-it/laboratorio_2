@@ -1,0 +1,31 @@
+/* Estilos para el menú horizontal de motores de búsqueda */
+
+/* Contenedor principal del menú horizontal */
+#menuhorizontal {
+    margin: 0;                /* Elimina márgenes externos predeterminados */
+    padding: 0;               /* Elimina relleno interno predeterminado */
+    list-style-type: none;    /* Remueve los puntos/bullets de la lista */
+}
+
+/* Estilos para los elementos de lista dentro del menú */
+#menuhorizontal li {
+    float: left;              /* Alinea los elementos horizontalmente */
+}
+
+/* Estilos para los enlaces del menú horizontal */
+#menuhorizontal a {
+    width: 100px;             /* Ancho fijo de 100px para cada enlace */
+    text-decoration: none;    /* Elimina el subrayado predeterminado */
+    text-align: center;       /* Centra el texto horizontalmente */
+    color: #ff0000;           /* Color rojo para el texto */
+    background-color: #f8f8f8; /* Color de fondo claro (corregido de #fff8e8) */
+    padding: 3px 5px;         /* Relleno: 3px arriba/abajo, 5px izquierda/derecha */
+    border-right: 1px solid blue; /* Línea divisoria azul a la derecha */
+    display: block;           /* Convierte en elemento de bloque */
+}
+
+/* Estilos para enlaces al pasar el mouse (efecto hover) */
+#menuhorizontal a:hover {
+    background-color: #336699; /* Cambia fondo a azul oscuro al pasar mouse */
+    color: #ffffff;           /* Cambia texto a blanco al pasar mouse */
+}
